@@ -26,9 +26,9 @@
 **(注 : 一部、補足があるのでこちらに書きます)**
 > Recommand Version と書かれているバージョンのエディターをインストールします。
 
-こちら2024/03/29時点で2022.3.22f1がRecommand Versionですので、こちらのインストールをお願いします。結構長い時間がかかると思うので、なかなかインストールが終わらなくても焦らなくて大丈夫です。
+2024/03/29時点で、"**2022.3.22f1**"がRecommanded Versionですので、こちらのインストールをお願いします。結構長い時間がかかると思うので、なかなかインストールが終わらなくても焦らなくて大丈夫です。
 
-![](https://github.com/Elise3993/unityCASruTutorial/blob/main/Unity_version_20240329.webp)
+![](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_Unity_version_20240329.png)
 
 ## Visual Studio Codeのインストール
 
