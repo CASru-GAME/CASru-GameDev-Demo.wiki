@@ -28,14 +28,39 @@
 
 2024/03/29時点で、「**2022.3.22f1**」がRecommanded Versionですので、こちらのインストールをお願いします。結構長い時間がかかると思うので、なかなかインストールが終わらなくても焦らなくて大丈夫です。
 
-![](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_Unity_version_20240329.png)
+![2024/03/29時点の最新バージョン](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_Unity_version_20240329.png)
 
 > 図 6,7 からわかるように Microsoft Visual Studio Community と下の日本語パックの欄にチェックを入れます。
 
 今回は代わりに「Visual Studio Code」をコードエディタとして使用するので、こちらの欄には**チェックを入れないでください**。
 
 ## 体験会データのダウンロード&Unityで開いてみる
+Unityがインストールできたら、体験会で使うデータを実際にUnityで開いて見ましょう！
 
+### 体験会データのダウンロード
+まず、下のページにアクセスしましょう！(GitHubというサービスを用いてデータを保管しています)
+
+[体験会のデータ保管場所](https://github.com/Elise3993/unityCASruTutorial)
+
+以下の通りにDownload ZIPをクリックし、 このサイトに保管されているゲームのデータをダウンロードしましょう！
+![ZIPダウンロード、手順1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_01_data%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%891.png)
+
+![ZIPダウンロード、手順2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_02_data%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%892.png)
+
+### ダウンロードしたZIPファイルの展開
+ダウンロードされたファイルはZIPと呼ばれる形式でデータ自体が圧縮されているため、**展開**して圧縮される前の状態に戻します。
+
+![ZIP解凍、手順1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_03_%E8%A7%A3%E5%87%8D1.png)
+
+展開先のフォルダはどこでも大丈夫です。(今回はZIPファイルと同じ場所に展開しています。)
+![ZIP解凍、手順2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_04_%E8%A7%A3%E5%87%8D2.png)
+
+### 展開したデータをUnityで開く
+[Unityのインストール](#Unityのインストール)でインストールしたUnity Hubを開き、
+
+![Unityで開く1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_05_Unity%E3%82%92%E9%96%8B%E3%81%8F.png)
+
+![Unityで開く2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_06_Unity%E3%82%92%E9%96%8B%E3%81%8F2.png)
 
 ## Visual Studio Codeのインストール
 
