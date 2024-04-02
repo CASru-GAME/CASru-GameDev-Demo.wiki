@@ -73,8 +73,14 @@ Unityがインストールできたら、体験会で使うデータを実際に
 ![Untitled対策2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_01.png)
 
 ## Visual Studio Codeのインストール
+### **現在編集途中です**
 
-([こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)を参考にさせていただきました。)
+[こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)の記事の
+(拡張機能まで入れる方法。エラーが起きる可能性あり)
+- "VSCodeをインストールする"
+- "VSCodeに拡張機能をインストールする"
+- "Unity の新規プロジェクトを作成する"の代わりに、[体験会データのダウンロード&Unityで開いてみる](#体験会データのダウンロード&Unityで開いてみる)で開いたプロジェクトを開く
+- "UnityのPackage ManagerからVisual Studio EditorをImportする"
 
 [こちら](https://dotnet.microsoft.com/ja-jp/download)から.NETをダウンロード
 
