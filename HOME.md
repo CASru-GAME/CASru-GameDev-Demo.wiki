@@ -76,6 +76,13 @@ Unityがインストールできたら、体験会で使うデータを実際に
 
 ([こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)を参考にさせていただきました。)
 
+[こちら][https://dotnet.microsoft.com/ja-jp/download]から.NETをダウンロード
+
+.NETダウンロード後はPCを再起動すると適用されるようです。
+([こちら](https://www.orionn.silver-fruit.com/netcoresdkerr/)のページを参考にさせていただきました。)
+
+
+
 
 
 
