@@ -32,7 +32,9 @@
 
 > 図 6,7 からわかるように Microsoft Visual Studio Community と下の日本語パックの欄にチェックを入れます。
 
-今回は代わりに「Visual Studio Code」をコードエディタとして使用するので、こちらの欄には**チェックを入れないでください**。
+のちの説明で使用する「Visual Studio Code」をコードエディタとして使用する場合、こちらの欄には**チェックを入れないでください**。(Visual Studio Codeの方がVisual Studioより軽いので、本サークルとしては推奨してます)
+
+![チェックを入れるな](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_01_Unity%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB.png)
 
 ## 体験会データのダウンロード&Unityで開いてみる
 Unityがインストールできたら、体験会で使うデータを実際にUnityで開いて見ましょう！
@@ -56,16 +58,25 @@ Unityがインストールできたら、体験会で使うデータを実際に
 ![ZIP解凍、手順2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_04_%E8%A7%A3%E5%87%8D2.png)
 
 ### 展開したデータをUnityで開く
-[Unityのインストール](#Unityのインストール)でインストールしたUnity Hubを開き、
+[Unityのインストール](#Unityのインストール)でインストールしたUnity Hubを開き、以下の写真の通りに開く→taikenkai2023を選択するとUnityでデータが開けると思います
+
+(バージョンが違います、みたいな注意が表示された場合、**2022.3.22f1**を選択して開いてください)
 
 ![Unityで開く1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_05_Unity%E3%82%92%E9%96%8B%E3%81%8F.png)
 
 ![Unityで開く2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/02_06_Unity%E3%82%92%E9%96%8B%E3%81%8F2.png)
 
+ここで、左側のhierarchyウインドウにuntitledと表示されている場合、以下の手順に沿って、GameSceneに移動してください(SceneはUnityの場面を指します。TitleScene、GamaSceneみたいに分けて使います)
+
+![Untitled対策1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_01.png)
+
+![Untitled対策2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_01.png)
+
 ## Visual Studio Codeのインストール
 
-# 後で書きます！！
-(インストール方法をここに書く)
-(Unityと提携する方法をここに書く)
+([こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)を参考にさせていただきました。)
+
+
+
 
 
