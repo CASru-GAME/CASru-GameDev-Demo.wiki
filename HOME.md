@@ -32,9 +32,14 @@
 
 > 図 6,7 からわかるように Microsoft Visual Studio Community と下の日本語パックの欄にチェックを入れます。
 
-のちの説明で使用する「Visual Studio Code」をコードエディタとして使用する場合、こちらの欄には**チェックを入れないでください**。(Visual Studio Codeの方がVisual Studioより軽いので、本サークルとしては推奨してます)
+# (コードエディタの説明をここに書く！)
 
-![チェックを入れるな](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_01_Unity%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB.png)
+のちの説明で使用する「Visual Studio Code」をコードエディタとして使用する場合、こちらの欄には**チェックを入れる必要はないです**。~~(Visual Studio Codeの方がVisual Studioより軽いので、本サークルとしては推奨してます)~~
+
+[Visual Studio Codeのインストール](#Visual-Studio-Codeのインストール)にて紹介するサイトを元に、実際に私自身でVisual Studio CodeをダウンロードしてUnityへ導入までしてみたのですが、手順が少々多く複雑に感じたため、PCやネットに不慣れな方は以下の欄にチェックをつけておくのがいいと思います。(チェックをつけた場合、[Visual Studio Codeのインストール](#Visual-Studio-Codeのインストール)の手順は不要になります。)
+
+
+![チェックを入れる必要はない](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_01_Unity%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB.png)
 
 ## 体験会データのダウンロード&Unityで開いてみる
 Unityがインストールできたら、体験会で使うデータを実際にUnityで開いて見ましょう！
