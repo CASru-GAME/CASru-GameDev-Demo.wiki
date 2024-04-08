@@ -80,7 +80,6 @@ Unityがインストールできたら、体験会で使うデータを実際に
 ![Untitled対策2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_01.png)
 
 ## Visual Studio Codeのインストール
-### **現在編集途中です**
 
 [こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)の記事を参考に導入を進めてください！！以下、↑の導入をすべて進めたものとして、導入手順を書きます。""で囲まれた部分は記事中の見出しと対応しています。
 
@@ -93,6 +92,8 @@ Unityがインストールできたら、体験会で使うデータを実際に
 
 .NETダウンロード後はPCを再起動すると適用されるようです。
 ([こちら](https://www.orionn.silver-fruit.com/netcoresdkerr/)のページを参考にさせていただきました。)
+
+以上でVisual Studio Codeの導入は完了です！お疲れさまでした！
 
 
 
