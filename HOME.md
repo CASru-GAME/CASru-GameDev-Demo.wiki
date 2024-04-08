@@ -34,8 +34,6 @@
 
 > 図 6,7 からわかるように Microsoft Visual Studio Community と下の日本語パックの欄にチェックを入れます。
 
-# (コードエディタの説明をここに書く！)
-
 のちの説明で使用する「Visual Studio Code」をコードエディタとして使用する場合、こちらの欄には**チェックを入れる必要はないです**。~~(Visual Studio Codeの方がVisual Studioより軽いので、本サークルとしては推奨してます)~~
 
 [Visual Studio Codeのインストール](#Visual-Studio-Codeのインストール)にて紹介するサイトを元に、実際に私自身でVisual Studio CodeをダウンロードしてUnityへ導入までしてみたのですが、手順が少々多く複雑に感じたため、PCやネットに不慣れな方は以下の欄にチェックをつけておくのがいいと思います。(チェックをつけた場合、[Visual Studio Codeのインストール](#Visual-Studio-Codeのインストール)の手順は不要になります。)
@@ -94,7 +92,6 @@ Unityがインストールできたら、体験会で使うデータを実際に
 ([こちら](https://www.orionn.silver-fruit.com/netcoresdkerr/)のページを参考にさせていただきました。)
 
 以上でVisual Studio Codeの導入は完了です！お疲れさまでした！
-
 
 
 
