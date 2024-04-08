@@ -11,6 +11,8 @@
 
 それでは早速導入に移りましょう！
 
+(わからないことがあったり、導入途中で詰まったりした場合はTwitterのDMに質問をもらえればお答えします！)
+
 ## Unityのインストール
 **それでは早速Unityをインストールしてみましょう！**
 
@@ -80,14 +82,14 @@ Unityがインストールできたら、体験会で使うデータを実際に
 ## Visual Studio Codeのインストール
 ### **現在編集途中です**
 
-[こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)の記事の
-(拡張機能まで入れる方法。エラーが起きる可能性あり)
+[こちら](https://qiita.com/riekure/items/ec35feeef553637a4113)の記事を参考に導入を進めてください！！以下、↑の導入をすべて進めたものとして、導入手順を書きます。""で囲まれた部分は記事中の見出しと対応しています。
+
 - "VSCodeをインストールする"
 - "VSCodeに拡張機能をインストールする"
 - "Unity の新規プロジェクトを作成する"の代わりに、[体験会データのダウンロード&Unityで開いてみる](#体験会データのダウンロード&Unityで開いてみる)で開いたプロジェクトを開く
 - "UnityのPackage ManagerからVisual Studio EditorをImportする"
 
-[こちら](https://dotnet.microsoft.com/ja-jp/download)から.NETをダウンロード
+[こちら](https://dotnet.microsoft.com/ja-jp/download)から.NET8.0をダウンロード
 
 .NETダウンロード後はPCを再起動すると適用されるようです。
 ([こちら](https://www.orionn.silver-fruit.com/netcoresdkerr/)のページを参考にさせていただきました。)
