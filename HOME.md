@@ -77,7 +77,7 @@ Unityがインストールできたら、体験会で使うデータを実際に
 
 ![Untitled対策1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_01.png)
 
-![Untitled対策2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_01.png)
+![Untitled対策2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/README_02.png)
 
 ## Visual Studio Codeのインストール
 
