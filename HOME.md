@@ -92,6 +92,7 @@ Unityがインストールできたら、体験会で使うデータを実際に
 - "Unity の新規プロジェクトを作成する"の代わりに、[体験会データのダウンロード&Unityで開いてみる](#体験会データのダウンロード&Unityで開いてみる)で開いたプロジェクトを開く
 - "UnityのPackage ManagerからVisual Studio EditorをImportする"
 (画面にunlockのボタンが出てない場合は飛ばしてください、既にimportされています(下のような場合))
+
 ![](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/Unity%E3%81%ABVScode%E5%B0%8E%E5%85%A5.png)
 
 [こちら](https://dotnet.microsoft.com/ja-jp/download)から.NET8.0をダウンロード
