@@ -34,7 +34,7 @@
 
 > 図 6,7 からわかるように Microsoft Visual Studio Community と下の日本語パックの欄にチェックを入れます。
 
-## コードエディタとは
+### コードエディタとは
 
 Microsoft Visual Studio Communityとは統合開発環境であり、ソフト一つにシステム開発に必要な機能が詰まっています。チェック欄にチェックを入れた場合、Microsoft Visual Studio Communityが自動でインストールされ、コードエディタの機能を用いて快適にUnityのプログラムを書くことができます。以下は、あとで導入の紹介をするコードエディタ、Visual Studio Codeの画面です。コードが色分けされていたり、フォルダ構造が左側に表示されていたりと、プログラムを快適に書くのに必要な機能が詰まっています。
 
@@ -46,6 +46,17 @@ Microsoft Visual Studio Communityとは統合開発環境であり、ソフト�
 
 
 ![チェックを入れる必要はない](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/01_01_Unity%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB.png)
+
+### Unity Hubの日本語化
+Unity Hubはデフォルトでは英語で表示されますが、拡張機能などを入れずに日本語化できます。まず、ホーム画面左上の歯車のマークをクリックしてください。
+
+![UnityHub日本語化1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/UnityHub%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%961.png)
+
+その後、AppearanceからLanguageを選択し、日本語にしてください。
+
+![UnityHub日本語化2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/UnityHub%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%962.png)
+
+これで日本語化が完了しました。
 
 ## 体験会データのダウンロード&Unityで開いてみる
 Unityがインストールできたら、体験会で使うデータを実際にUnityで開いて見ましょう！
