@@ -118,10 +118,13 @@ Unityがインストールできたら、体験会で使うデータを実際に
 Visual Studio Codeを入れたばかりだと、日本語化されておらず英語になっていると思います。これを拡張機能を用いて日本語化することが出来ます。
 
 VScodeの左側に表示されるサイドバーから四角4つのマークをクリックし、画面左上の検索窓にJapaneseと打ちます。Japanese Language Packが一番上に表示されると思うので、それをInstallします。
+
 ![VScodeの日本語化1](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/VScode%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%961.png)
 
 インストールが終わると画面右下に以下の画像のようなポップアップが表示されると思うので、青いボタンをクリックします。
+
 ![VScodeの日本語化2](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/VSCode%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%962.png)
 
 再起動後、日本語化が完了しているはずです！
+
 ![VScodeの日本語化3](https://github.com/Elise3993/unityCASruTutorial/blob/main/Wiki_Images/VSCode%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%963.png)
